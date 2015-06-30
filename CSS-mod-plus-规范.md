@@ -91,27 +91,6 @@ class="mod-cards-img"
 
 > 属性选择器不支持 IE6
 
-
-### 间距规范指南
-
-原则：最小化影响原则。例如避免使用`margin-bottom`等影响兄弟模块的属性，这样才能方便进行统一间距控制。
-
-如果采用属性选择器的继承方案可以批量设置默认间距：
-
-```
-/*设置模块之间默认间距*/
-[class^="mod"],
-[class*=" mod-"] {
-    margin: 20px 20px 0 20px;
-}
-
-/*对页底最后一个模块特殊处理*/
-#main [class^="mod"]:last-child,
-#main [class*=" mod-"]:last-child {
-    margin-bottom: 20px;
-}
-```
-
 ## 控件
 
 实现网站交互的基础控件，与具体业务无关。除了浏览器自带的表单控件，也包括自定义控件。
@@ -138,12 +117,6 @@ class="mod-cards-img"
 ```
 .ui-dialog-focus .ui-dialog-title {}
 ```
-
-## CSS 项目管理指南
-
-1. 公用样式需要由专人负责（例如团队骨干）
-2. 公用样式一定需要有文档与 Demo
-3. 规范一定是与设计师或产品经理共同制定
 
 ## 总结
 
