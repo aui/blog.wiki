@@ -85,7 +85,7 @@ class="mod-cards-img"
 
 ```
 [class^="mod-cards"] .title,
-[class*=" mod-cards"] .title {} /*父类样式*/
+[class*=" mod-cards"] .title {}  /*父类样式*/
 .mod-cards-img .title {}         /*复写父类的样式*/
 ```
 
