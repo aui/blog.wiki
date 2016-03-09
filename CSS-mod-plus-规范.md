@@ -93,14 +93,13 @@ class="mod-cards-img"
 
 ```
 /*定义基础类样式*/
-[class^="mod-cards"]] {}
+[class^="mod-cards"][class*=" mod-cards"] {}
 
 /*继承并覆盖基础类样式*/
 .mod-cards-img .title {}
 ```
 
 > 属性选择器方案不支持 IE6
-> 属性选择器方案要求基类写在前面
 
 ## 控件
 
