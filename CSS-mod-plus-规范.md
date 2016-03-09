@@ -78,8 +78,11 @@ class="mod-cards mod-cards-img"
 ```
 
 ```
-.mod-cards .title {}             /*父类样式*/
-.mod-cards-img .title {}         /*复写父类的样式*/
+/*定义基础类样式*/
+.mod-cards .title {}
+
+/*继承并覆盖基础类样式*/
+.mod-cards-img .title {}
 ```
 
 **方式二：属性选择器**
@@ -89,9 +92,11 @@ class="mod-cards-img"
 ```
 
 ```
-[class^="mod-cards"] .title,
-[class*=" mod-cards"] .title {}  /*父类样式*/
-.mod-cards-img .title {}         /*复写父类的样式*/
+/*定义基础类样式*/
+[class^="mod-cards"][class*=" mod-cards"] {}
+
+/*继承并覆盖基础类样式*/
+.mod-cards-img .title {}
 ```
 
 > 属性选择器方案不支持 IE6
