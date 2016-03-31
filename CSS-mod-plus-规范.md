@@ -93,7 +93,7 @@ class="mod-cards-img"
 
 ```
 /*定义基础类样式*/
-[class^="mod-cards-"][class*=" mod-cards-"] {}
+[class^="mod-cards-"],[class*=" mod-cards-"] {}
 
 /*继承并覆盖基础类样式*/
 .mod-cards-img .title {}
